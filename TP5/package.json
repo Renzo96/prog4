@@ -1,0 +1,9 @@
+{
+  "name": "tp4",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix registro-eventos\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
